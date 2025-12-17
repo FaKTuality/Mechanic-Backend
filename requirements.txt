@@ -4,3 +4,4 @@ flask-sqlalchemy
 python-jose
 psycopg2-binary
 werkzeug
+gunicorn
